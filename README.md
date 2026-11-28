@@ -6,6 +6,8 @@ Our project connects maglev trains to electromagnetics through a quantitative an
 
 ## Start here
 
+- [Slide 7 derivation companion](analysis/SLIDE_7_COMPANION.md) — equation sequence, symbols, and a short presenter explanation for the teammate finishing that section.
+
 - [November 27 update review](docs/UPDATE_REVIEW_2026-11-27.md) — current slides switch the example to Linimo and a static lift model; explains the differences from the earlier Shanghai direction and what remains unfinished.
 
 - [Verified lift research](docs/LIFT_RESEARCH.md) and [worked two-gap model](analysis/LIFT_MODEL.md) — November 19 background work, with illustrative calculations.
