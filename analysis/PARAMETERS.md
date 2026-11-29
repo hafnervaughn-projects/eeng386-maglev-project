@@ -1,5 +1,7 @@
 # Parameter worksheet
 
+**Historical worksheet:** this table preserves the early illustrative example. The current source-based parameter ledger is [here](../docs/backbone/PARAMETERS_AND_UNCERTAINTY.md). Do not use the values below as Linimo or HSST specifications.
+
 Current model inputs are classroom assumptions. Replace them only with values that describe the same suspension unit and geometry. Keep a page/table citation for each published value.
 
 | Quantity | Current value | Status | Needed source/detail |

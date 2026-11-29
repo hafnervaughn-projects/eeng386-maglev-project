@@ -1,0 +1,28 @@
+{
+  "checks_passed": true,
+  "rk4_max_state_errors": [
+    9.109261953632597e-07,
+    4.948371724183831e-08,
+    2.8836502231205374e-09
+  ],
+  "rk4_refinement_ratios": [
+    18.40860481259631,
+    17.160096895624736
+  ],
+  "linearization_relative_errors": {
+    "open_loop": 4.6263276623510835e-05,
+    "feedback": 5.525996980004777e-07
+  },
+  "open_loop_energy_absolute_drift": 3.1086244689504383e-15,
+  "open_loop_domain_stop_reference_ms": 79.48681947670512,
+  "final_feedback_gap_mm": 8.023165116876925,
+  "feedback_current_ratio_minmax": [
+    1.0023960701299421,
+    1.0499999999999998
+  ],
+  "python": "3.12.5",
+  "numpy": "2.1.0",
+  "scipy": "1.18.1",
+  "matplotlib": "3.9.2",
+  "script_sha256": "d91e947cfc4749f71d10473ecf96ca32984982028d430bcebd90bfb6dbc7996d"
+}

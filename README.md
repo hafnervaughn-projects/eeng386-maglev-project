@@ -2,9 +2,14 @@
 
 EENG 386 · Fall 2026 · Presentation: **December 3, 2026**
 
-Our project connects maglev trains to electromagnetics through a quantitative analysis of magnetic lift. The shared team notes currently identify **Shanghai maglev, lift focused** as the direction. Exact model, parameters, roles, and final scope still need team agreement.
+Our current application is **Linimo / HSST**, focused on attractive electromagnetic lift and air-gap sensitivity. Production Linimo facts are separated from a historical HSST-100 reference calculation. Earlier Shanghai plans and illustrative values remain as dated background; they are not the current numerical basis.
 
 ## Start here
+
+- **[Project backbone](docs/backbone/README.md)** — current class connections, parameters, original dynamic simulation, rubric evidence and team review tasks.
+- [Latest separate presentation draft](outputs/Linimo_Presentation_Review_Draft.pptx) — previously approved review copy; the shared team presentation remains separate.
+- [Primary-source research register](docs/research/linimo-review/RESEARCH.md) — operator, supplier, developer and independent model sources, with claim boundaries.
+- [Rubric evidence audit](docs/backbone/RUBRIC_EVIDENCE.md) — prepared evidence versus what still needs team review, presentation and rehearsal.
 
 - [Slide 7 derivation companion](analysis/SLIDE_7_COMPANION.md) — equation sequence, symbols, and a short presenter explanation for the teammate finishing that section.
 
@@ -46,4 +51,4 @@ For code changes, create a branch, commit the change, and open a pull request fo
 | `figures/` | Labeled plots and diagrams for slides |
 | `slides/` | Presentation source and final PDF |
 
-The plan is a starting point. An [illustrative MATLAB parameter sweep](matlab/lift_sweep.m) is available with a [parameter worksheet](analysis/PARAMETERS.md). Keep sourced train specifications separate from illustrative model assumptions; these results do not validate a real train.
+Use [hsst_reference_sweep.m](matlab/hsst_reference_sweep.m) or [the presentation analysis](analysis/presentation_review/plot_sensitivity.py) for the current static reference. The [new ideal dynamics](analysis/backbone/ems_dynamics.py) add a time-domain demonstration with illustrative feedback and independent theory/numerical checks. The old [illustrative sweep](matlab/lift_sweep.m) is retained for history. None of these results validate production Linimo hardware.

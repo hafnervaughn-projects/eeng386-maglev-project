@@ -1,5 +1,7 @@
 # A defined two-gap EMS lift model
 
+**Historical illustrative example:** the100kg/500turn/10mm numbers below are retained for history, not the current presentation calculation. Current inputs and boundaries are in [the source-based ledger](../docs/backbone/PARAMETERS_AND_UNCERTAINTY.md); use [the current class derivation](../docs/backbone/CLASS_CONNECTIONS.md) and `matlab/hsst_reference_sweep.m` for the historical HSST reference.
+
 This is a classroom derivation and worked example, not a reconstruction of the train's proprietary hardware. Source context: [Schmid et al., MAGLEV 2022](https://elib.uni-stuttgart.de/server/api/core/bitstreams/2cf32cad-7b4b-4774-a780-0c3833cd4e9b/content). The numerical values below are illustrative assumptions, not taken from that paper.
 
 ## Geometry and assumptions

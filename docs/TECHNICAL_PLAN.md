@@ -1,5 +1,7 @@
 # Proposed technical plan
 
+**Historical November17 plan:** the Shanghai direction and “no validated parameters” status below describe that early pass. Current Linimo/HSST scope, source-backed reference inputs and checked numerical work are in [the backbone](backbone/README.md). Exact production magnet parameters remain unresolved.
+
 ## Direction in the shared notes
 
 The live Word document reviewed November 17 identifies Shanghai maglev with a lift focus. It also lists EMS, EDS, propulsion/guidance, and inductance as candidate concepts and includes research/modeling links. Those candidates are not all required presentation sections.

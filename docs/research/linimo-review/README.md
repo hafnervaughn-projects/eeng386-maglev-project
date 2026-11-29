@@ -1,6 +1,6 @@
 # Linimo presentation review packet
 
-Prepared November 28, 2026. **Local review only. Do not commit or push until Vaughn approves the slides.** Existing GitHub files and the shared team presentation are unchanged.
+Prepared November 28, 2026. This presentation/research packet was subsequently approved and added to GitHub as separate files. The shared team presentation was not changed. New work beyond this packet is organized in [the backbone](../../backbone/README.md).
 
 The presentation tells one story: attraction provides lift; two short air gaps set the magnetic reluctance; magnetic energy gives force; force sensitivity explains the need for feedback. Production Linimo facts are separated from a historical HSST-100 reference calculation.
 

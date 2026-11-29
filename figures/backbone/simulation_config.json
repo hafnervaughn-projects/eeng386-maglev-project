@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "gap_m": 0.008,
+    "mass_equivalent_kg": 625,
+    "turns_linked_interpretation": 304,
+    "pole_area_m2": 0.017248,
+    "current_A": 27.992817170211598
+  },
+  "illustrative_controller": {
+    "dimensionless_kp": 2.0,
+    "dimensionless_kd": 2.0,
+    "current_ratio_limits": [
+      0,
+      1.5
+    ]
+  },
+  "initial_condition": {
+    "gap_ratio": 1.025,
+    "velocity": 0
+  },
+  "domain_stop_gap_ratio": [
+    0.5,
+    1.5
+  ],
+  "claim_boundary": "Ideal instantaneous current actuator; no coil resistance, delay, vehicle coupling or production controller data."
+}

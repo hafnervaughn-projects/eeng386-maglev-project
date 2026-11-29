@@ -2,7 +2,7 @@
 % Iwaya & Tanaka, NASA/CP-1998-207654, printed p.30, Table 1 (PDF p.50).
 % N interpreted as linked turns; 625 kg is rated mass-equivalent lift, not magnet mass.
 % Ideal model: FTA-MD-26-7029-2002.1 section 5.3.2. See outputs/Linimo_Source_and_Math_Notes.md.
-% Run: lift_sweep
+% Run: hsst_reference_sweep
 % Geometry/derivation: ../analysis/LIFT_MODEL.md
 clear; close all; clc;
 mu0 = 4*pi*1e-7;     % H/m, classroom approximation
