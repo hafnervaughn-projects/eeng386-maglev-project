@@ -1,0 +1,11 @@
+{
+  "A_per_pole_m2": 0.017248,
+  "F_ref_N": 6131.25,
+  "B_ref_T": 0.6683594186916644,
+  "I_ref_A": 27.9928171702116,
+  "pressure_Pa": 177737.99860853434,
+  "dF_dd_N_per_m_at_fixed_I": -1532812.5,
+  "ideal_open_loop_growth_rate_per_s": 49.52272205765753,
+  "checks": "equilibrium, pressure, coenergy and square-law scaling passed",
+  "boundary": "ideal historical HSST-100 reference; no measured Linimo current or validated controller"
+}
