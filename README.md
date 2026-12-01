@@ -6,6 +6,8 @@ Our current application is **Linimo / HSST**, focused on attractive electromagne
 
 ## Start here
 
+- [Transcripts](transcripts/README.md) — meeting records and agreed presentation changes.
+
 - **[Project backbone](docs/backbone/README.md)** — current class connections, parameters, original dynamic simulation, rubric evidence and team review tasks.
 - [Latest separate presentation draft](outputs/Linimo_Presentation_Review_Draft.pptx) — previously approved review copy; the shared team presentation remains separate.
 - [Primary-source research register](docs/research/linimo-review/RESEARCH.md) — operator, supplier, developer and independent model sources, with claim boundaries.
